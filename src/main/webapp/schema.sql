@@ -9,6 +9,7 @@ CREATE TABLE usuarios (
     id VARCHAR(50) PRIMARY KEY,
     clave VARCHAR(255) NOT NULL,
     nombre VARCHAR(100) NOT NULL,
+    email VARCHAR(150),
     rol VARCHAR(50) NOT NULL
 );
 
