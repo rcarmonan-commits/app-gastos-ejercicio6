@@ -54,6 +54,9 @@ public class ServletUsuario extends HttpServlet {
             case "listarPorRol":
                 listarUsuariosPorRol(request, response);
                 break;
+            case "buscar":
+                buscarUsuarioPorNombre(request, response);
+                break;
             default:
                 listarUsuarios(request, response);
                 break;
@@ -160,6 +163,19 @@ public class ServletUsuario extends HttpServlet {
         request.setAttribute("listaUsuarios", lista);
         request.setAttribute("totalUsuariosRol", lista.size());
         request.setAttribute("rolBuscado", rol);
+        
+        request.getRequestDispatcher("/vistas/usuarios_lista.jsp").forward(request, response);
+    }
+
+    private void buscarUsuarioPorNombre(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+        String parteNombre = request.getParameter("parteNombre");
+        if (parteNombre == null) parteNombre = "";
+        
+        List<Usuario> lista = crudUsuario.buscarPorNombre(parteNombre);
+        request.setAttribute("listaUsuarios", lista);
+        if (lista.isEmpty()) {
+            request.setAttribute("mensaje", "No se encontró información para el usuario buscado.");
+        }
         
         request.getRequestDispatcher("/vistas/usuarios_lista.jsp").forward(request, response);
     }

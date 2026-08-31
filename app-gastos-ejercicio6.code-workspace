@@ -2,6 +2,9 @@
 	"folders": [
 		{
 			"path": "."
+		},
+		{
+			"path": "../app-gastos-ejercicio6_Spring_Boot_MVC_con_Thymeleaf"
 		}
 	],
 	"settings": {}

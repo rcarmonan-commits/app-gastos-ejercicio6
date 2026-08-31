@@ -58,6 +58,15 @@
                 <strong>Total de usuarios con rol '<%= rolBuscado %>':</strong> <%= totalUsuariosRol %>
             </div>
         <% } %>
+        
+        <% 
+            String mensaje = (String) request.getAttribute("mensaje");
+            if (mensaje != null) {
+        %>
+            <div style="background: rgba(239, 68, 68, 0.1); padding: 1rem; border-radius: 8px; border: 1px solid #ef4444; color: #f87171; margin-bottom: 1rem; text-align: center;">
+                <strong><%= mensaje %></strong>
+            </div>
+        <% } %>
 
         <table>
             <thead>
