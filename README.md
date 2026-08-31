@@ -39,5 +39,9 @@ Para configurar las variables de la base de datos y del servidor de correos SMTP
 * **Video de Sustentación (YouTube/Vimeo):** [PON_AQUI_LA_URL_DE_TU_VIDEO]
 * **Aplicación Desplegada (Alwaysdata):** [PON_AQUI_LA_URL_DE_TU_APLICACION_EN_INTERNET]
 
+## 6. Historial de Cambios / Correcciones
+
+* **Agosto 2026:** Se corrigió un error en el módulo de usuarios donde la búsqueda no funcionaba porque el `ServletUsuario` ignoraba el parámetro de búsqueda. También se corrigió la funcionalidad del botón limpiar y se mostraron los mensajes correspondientes al usuario.
+
 ---
 *Desarrollado para la Unidad 1 - Desarrollo Web.*
