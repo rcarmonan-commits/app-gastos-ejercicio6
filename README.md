@@ -33,11 +33,11 @@ Para configurar las variables de la base de datos y del servidor de correos SMTP
 
 ## 5. Datos de Entrega
 
-* **Estudiante:** [PON_AQUI_TU_NOMBRE_COMPLETO_Y_CODIGO]
+* **Estudiante:** Ricardo Carmona
 * **Ejercicio Asignado:** Número 6 - Gasto
-* **Código Fuente (GitHub):** [PON_AQUI_LA_URL_DE_TU_REPOSITORIO]
-* **Video de Sustentación (YouTube/Vimeo):** [PON_AQUI_LA_URL_DE_TU_VIDEO]
-* **Aplicación Desplegada (Alwaysdata):** [PON_AQUI_LA_URL_DE_TU_APLICACION_EN_INTERNET]
+* **Código Fuente (GitHub):** https://github.com/rcarmonan-commits/app-gastos-ejercicio6
+* **Video de Sustentación (YouTube/Vimeo):** [Pendiente de añadir URL]
+* **Aplicación Desplegada (Alwaysdata):** http://app-gastos-ejercicio6.alwaysdata.net/
 
 ## 6. Historial de Cambios / Correcciones
 
